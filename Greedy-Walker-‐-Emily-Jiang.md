@@ -1,0 +1,5 @@
+Sorry, Professor. I'm not very familiar with posting assignments on this website. Since this is my first time using it, there might be some mistakes in the operation. When I saw Walker's example sketch, I immediately thought of a popular game in China called "Snake Battle". In the game "Snake Battle", the rules are that players control the movement direction of the snake to collect energy and continuously grow longer, while avoiding having the head collide with the bodies of other snakes. I referred to this rule and set the movement direction of the walker to be controlled by the mouse. Furthermore, a "food item" will be randomly generated. When the walker "eats" a food, it will grow by 5 pixels. During the production process, I noticed that the variation in the length of Walker was not as visually apparent. Therefore, I added text to display the length of Walker. Furthermore, to increase the difficulty appropriately, I have set a condition where if the walker hits the canvas boundary, it will "die" and the game will restart. Here is the code.
+
+link:https://editor.p5js.org/Emilyjiang/sketches/_5UtLIN_K
+
+ 
