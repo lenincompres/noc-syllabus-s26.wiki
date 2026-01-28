@@ -20,3 +20,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Matt - [Generative Maps](https://mattblanco.me/itp-nature-of-code/01_random_walkers/index.html), [code](https://github.com/Matt-Blanco/itp-nature-of-code/tree/main/01_random_walkers), [blog](http://127.0.0.1:4000/blog/2026/01/27/noc-1)
 * Han - [Blog](https://hushed-wednesday-c70.notion.site/Week-1-Random-Walker-2f50cee77fe58001a63dc8384cccf17f?source=copy_link)
 * Raven - [Blog](https://www.notion.so/Week1-Using-Random-Walkers-to-Model-Human-Expansion-and-Biological-Communities-2f542ee31e9d8117bf51db18c014fecf?source=copy_link), [Code](https://editor.p5js.org/Raven2950/sketches/FnoVShCW_)
+* Aditya - [Blog](https://thenatureofcodeadityaspring26.netlify.app/),
