@@ -15,7 +15,7 @@
 _(Please note this page is publicly viewable. You are welcome to post under a pseudonym and/or password protect your published assignment. Here is some [helpful information on privacy options for an NYU blog](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
 * Your Name - [Assignment Title](url)
-* arjun: [the definitive list of acceptable typos for a given word](https://github.com/arjunmakesthings/nature-of-code_sp2026); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/tree/main/sketches/260125_random-walker); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-1).
+* arjun: [the definitive list of acceptable typos for a given word](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/260125_random-walker/); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/tree/main/sketches/260125_random-walker); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-1).
 * Callie - [Assignment 1](https://callies-page.notion.site/Assignment-1-2ef949c57beb80f78697e5b694376b91)
 * Matt - [Generative Topography](https://mattblanco.me/itp-nature-of-code/01_random_walkers/index.html), [code](https://github.com/Matt-Blanco/itp-nature-of-code/tree/main/01_random_walkers), [blog](http://127.0.0.1:4000/blog/2026/01/27/noc-1)
 * Han - [Blog](https://hushed-wednesday-c70.notion.site/Week-1-Random-Walker-2f50cee77fe58001a63dc8384cccf17f?source=copy_link)
