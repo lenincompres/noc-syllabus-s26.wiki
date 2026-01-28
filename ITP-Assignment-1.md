@@ -22,3 +22,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Raven - [Blog](https://www.notion.so/Week1-Using-Random-Walkers-to-Model-Human-Expansion-and-Biological-Communities-2f542ee31e9d8117bf51db18c014fecf?source=copy_link), [Code](https://editor.p5js.org/Raven2950/sketches/FnoVShCW_)
 * Aditya - [Blog](https://thenatureofcodeadityaspring26.netlify.app/),
 * Kia - [Map Generator](https://www.notion.so/Week-1-Random-2f67f5ba759f81279fbfd53d48d1df69?source=copy_link), [Code](https://editor.p5js.org/yb2664/sketches/BhCs-lc2V)
+* Fiona - [Assignment 1](https://www.notion.so/W1-Assignment-Perlin-Noise-Random-walker-2f6701873e0780bc896dd8bd611951e0?source=copy_link)
