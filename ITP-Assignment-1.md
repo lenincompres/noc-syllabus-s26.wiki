@@ -21,3 +21,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Han - [Blog](https://hushed-wednesday-c70.notion.site/Week-1-Random-Walker-2f50cee77fe58001a63dc8384cccf17f?source=copy_link)
 * Raven - [Blog](https://www.notion.so/Week1-Using-Random-Walkers-to-Model-Human-Expansion-and-Biological-Communities-2f542ee31e9d8117bf51db18c014fecf?source=copy_link), [Code](https://editor.p5js.org/Raven2950/sketches/FnoVShCW_)
 * Aditya - [Blog](https://thenatureofcodeadityaspring26.netlify.app/),
+* Kia - [Map Generator](https://www.notion.so/Week-1-Random-2f67f5ba759f81279fbfd53d48d1df69?source=copy_link), [Code](https://editor.p5js.org/yb2664/sketches/BhCs-lc2V)
