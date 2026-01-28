@@ -17,3 +17,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Your Name - [Assignment Title](url)
 * arjun: [the definitive list of acceptable typos for a given word](https://github.com/arjunmakesthings/nature-of-code_sp2026); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/tree/main/sketches/260125_random-walker); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc-experiments_week-1).
 * Callie - [Assignment 1](https://callies-page.notion.site/Assignment-1-2ef949c57beb80f78697e5b694376b91)
+* Matt - [Generative Maps](https://mattblanco.me/itp-nature-of-code/01_random_walkers/index.html), [code](https://github.com/Matt-Blanco/itp-nature-of-code/tree/main/01_random_walkers), [blog](http://127.0.0.1:4000/blog/2026/01/27/noc-1)
