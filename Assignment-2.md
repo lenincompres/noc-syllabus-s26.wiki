@@ -12,4 +12,4 @@
 
 _(Please note this page is publicly viewable. You are welcome to post under a pseudonym and/or password protect your published assignment. Here is some [helpful information on privacy options for an NYU blog](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1). Finally, if you prefer not to post your assignment at all here, you may email the submission.)_
 
-* Your Name - [Assignment Title](url)
+* arjun - [love is a vector in space](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/week-2_vectors/); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/blob/main/sketches/week-2_vectors/sketch.js); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-2)
