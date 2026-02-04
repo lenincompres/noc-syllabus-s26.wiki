@@ -18,4 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Kia - [Map Generator](https://editor.p5js.org/yb2664/sketches/yP0VOtPgL) ; [blog](https://www.notion.so/Week-2-Vector-2fd7f5ba759f802cab94c5c993580301?source=copy_link)
 * Fiona -[Vector, pattern](https://editor.p5js.org/FionaHuang/sketches/270yLTS4z)
 * Matt - [Orbits](https://mattblanco.me/itp-nature-of-code/02-vectors/index.html), [Blog](https://mattblanco.me/blog/2026/02/02/noc-2)
-* Raven -[Code](https://editor.p5js.org/Raven2950/sketches/rHzCd6j6z)
+* Raven -[Code](https://editor.p5js.org/Raven2950/sketches/rHzCd6j6z),[Blog](https://www.notion.so/Week2-assignment-Modeling-Biological-Displacement-via-Hierarchical-Vector-Fields-2fd42ee31e9d80c49fc8f55f940d08ee?source=copy_link)
