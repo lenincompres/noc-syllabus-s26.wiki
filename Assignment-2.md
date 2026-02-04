@@ -19,3 +19,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Fiona -[Vector, pattern](https://editor.p5js.org/FionaHuang/sketches/270yLTS4z)
 * Matt - [Orbits](https://mattblanco.me/itp-nature-of-code/02-vectors/index.html), [Blog](https://mattblanco.me/blog/2026/02/02/noc-2)
 * Raven -[Code](https://editor.p5js.org/Raven2950/sketches/rHzCd6j6z),[Blog](https://www.notion.so/Week2-assignment-Modeling-Biological-Displacement-via-Hierarchical-Vector-Fields-2fd42ee31e9d80c49fc8f55f940d08ee?source=copy_link)
+* Han -[Blog](https://hushed-wednesday-c70.notion.site/Week-2-Vectors-2fc0cee77fe5800c8d8bf5babad55bca?source=copy_link)
