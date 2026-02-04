@@ -16,3 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Ivan - [PIXELY WORM](https://editor.p5js.org/giav2030/sketches/S35gvZpZ8) ; [blog](https://magnificent-thrush-e21.notion.site/Assignment-2-2faaf22aea5880528a52c2dd97edd1c8?source=copy_link)
 * Callie - [Neurons](https://callies-page.notion.site/Assignment-2-2fc949c57beb80efb94bc132fb92bef9)
 * Kia - [Map Generator](https://editor.p5js.org/yb2664/sketches/yP0VOtPgL) ; [blog](https://www.notion.so/Week-2-Vector-2fd7f5ba759f802cab94c5c993580301?source=copy_link)
+* Fiona -[Vector, pattern](https://editor.p5js.org/FionaHuang/sketches/270yLTS4z)
