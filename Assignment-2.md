@@ -15,3 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * arjun - [love is a vector in space](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/week-2_vectors/); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/blob/main/sketches/week-2_vectors/sketch.js); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-2)
 * Ivan - [PIXELY WORM](https://editor.p5js.org/giav2030/sketches/S35gvZpZ8) ; [blog](https://magnificent-thrush-e21.notion.site/Assignment-2-2faaf22aea5880528a52c2dd97edd1c8?source=copy_link)
 * Callie - [Neurons](https://callies-page.notion.site/Assignment-2-2fc949c57beb80efb94bc132fb92bef9)
+* Kia - [Map Generator](https://editor.p5js.org/yb2664/sketches/yP0VOtPgL) ; [blog](https://www.notion.so/Week-2-Vector-2fd7f5ba759f802cab94c5c993580301?source=copy_link)
