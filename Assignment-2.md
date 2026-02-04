@@ -17,3 +17,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Callie - [Neurons](https://callies-page.notion.site/Assignment-2-2fc949c57beb80efb94bc132fb92bef9)
 * Kia - [Map Generator](https://editor.p5js.org/yb2664/sketches/yP0VOtPgL) ; [blog](https://www.notion.so/Week-2-Vector-2fd7f5ba759f802cab94c5c993580301?source=copy_link)
 * Fiona -[Vector, pattern](https://editor.p5js.org/FionaHuang/sketches/270yLTS4z)
+* Matt - [Orbits](https://mattblanco.me/itp-nature-of-code/02-vectors/index.html), [Blog](https://mattblanco.me/blog/2026/02/02/noc-2)
