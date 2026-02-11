@@ -16,3 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Matt - [Force Fields](https://mattblanco.me/itp-nature-of-code/03_forces/index.html), [Blog](https://mattblanco.me/blog/2026/02/09/noc-3)
 * Callie - [moth to lamp](https://callies-page.notion.site/Assignment-3-303949c57beb809fbe6ada7ef84edc74?pvs=74)
 * Fiona - [Force] (https://editor.p5js.org/FionaHuang/full/HBidOEQLb)
+* Raven - [Vector of Grief](https://editor.p5js.org/Raven2950/sketches/lGwVVvIjH)
