@@ -18,3 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Fiona - [Force] (https://editor.p5js.org/FionaHuang/full/HBidOEQLb)
 * Raven - [Vector of Grief](https://editor.p5js.org/Raven2950/sketches/lGwVVvIjH),[blog](https://www.notion.so/Week3-Assignment-Force-Vector-of-Grief-2fd42ee31e9d80928339ebe0c6fd4792?source=copy_link)
 * Ivan - [theGOATparticle](https://editor.p5js.org/giav2030/sketches/7cwpYMEH1) [blog](https://magnificent-thrush-e21.notion.site/theGOATparticle-304af22aea5880079d62ca90f25d4329?source=copy_link)
+* Aditya - [Blog](https://thenatureofcode-aditya-s26.netlify.app/)
