@@ -10,3 +10,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Your Name - [Assignment Title](url)
 * Matt - [Oscillating Letter Forms](https://mattblanco.me/itp-nature-of-code/04_oscillators/index.html)
+* Ivan - [The Fifths Pendulum](https://magnificent-thrush-e21.notion.site/Assignment-4-The-Fifths-Pendulum-30baf22aea588058a5f3d56f953994a5)
