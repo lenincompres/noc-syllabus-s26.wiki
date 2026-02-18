@@ -12,3 +12,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Matt - [Oscillating Letter Forms](https://mattblanco.me/itp-nature-of-code/04_oscillators/index.html)
 * Ivan - [The Fifths Pendulum](https://magnificent-thrush-e21.notion.site/Assignment-4-The-Fifths-Pendulum-30baf22aea588058a5f3d56f953994a5)
 * arjun - [sketch](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/week-4_oscillation/index.html); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/blob/main/sketches/week-4_oscillation/sketch.js); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-4)
+* Callie - [squiggle painting](https://callies-page.notion.site/Assignment-4-309949c57beb80249f5ac36c3fd37f6a)
