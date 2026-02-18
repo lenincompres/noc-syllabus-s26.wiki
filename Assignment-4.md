@@ -14,3 +14,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * arjun - [sketch](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/week-4_oscillation/index.html); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/blob/main/sketches/week-4_oscillation/sketch.js); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-4)
 * Callie - [squiggle painting](https://callies-page.notion.site/Assignment-4-309949c57beb80249f5ac36c3fd37f6a)
 * Kia - [Circle](https://editor.p5js.org/yb2664/sketches/g4UFBLjoH)
+* Raven - [sketch](https://editor.p5js.org/Raven2950/sketches/wAI9CHFug)
