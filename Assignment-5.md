@@ -15,3 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * arjun: [sketch](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/week-5_bullshit-sentence-generator/index.html); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/tree/main/sketches/week-5_bullshit-sentence-generator); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-5).
 * Fiona - [Particles](https://editor.p5js.org/FionaHuang/sketches/PMt6WaJFM)
 * Han - [Particle](https://editor.p5js.org/baohan9986/sketches/YVgzMC5HN)
+* Matt - [Ephemeral Reading](https://mattblanco.me/itp-nature-of-code/05_particles/)
