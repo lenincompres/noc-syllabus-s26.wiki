@@ -13,3 +13,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Callie - [Particles](https://callies-page.notion.site/Assignment-5-311949c57beb8015b653e3b76747cbbb)
 * Kia - [Insulting](https://editor.p5js.org/yb2664/sketches/x16yIcsCC)
 * arjun: [sketch](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/week-5_bullshit-sentence-generator/index.html); [code](https://github.com/arjunmakesthings/nature-of-code_sp2026/tree/main/sketches/week-5_bullshit-sentence-generator); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-5).
+* Fiona - [Particles](https://editor.p5js.org/FionaHuang/sketches/PMt6WaJFM)
