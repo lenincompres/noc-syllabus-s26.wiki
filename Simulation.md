@@ -5,3 +5,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Name - [Project Title](project url)
 * Matt - [The Digital is Ephemeral](https://mattblanco.me/itp-nature-of-code/simulation/index.html)
 * arjun - emergent system with multiple software-interpretations; [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_midterm-log)
+* Han - [Rainstorm Simulator](https://editor.p5js.org/baohan9986/full/BekbLGEFG)
