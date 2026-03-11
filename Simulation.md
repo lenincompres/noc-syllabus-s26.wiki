@@ -10,3 +10,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Raven - [social relation field](https://editor.p5js.org/Raven2950/full/zu5aSpCSC),[blog](https://www.notion.so/simulation-project-Social-Relation-Field-31f42ee31e9d8003bb28edcc7b2e911d?source=copy_link)
 * Ivan - [Music of the Wind](https://giav2030.github.io/); [blog](https://magnificent-thrush-e21.notion.site/Midterm-Music-of-the-Wind-320af22aea58807dadefc323f040c68d)
 * Callie - [Under the microscope](https://callies-page.notion.site/Midterm-314949c57beb807397cefd5d2ac56cc9)
+* Fiona - [I love you painting tool](https://editor.p5js.org/FionaHuang/sketches/VvqrqNPzM)
