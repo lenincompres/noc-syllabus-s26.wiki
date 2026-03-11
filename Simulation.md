@@ -12,4 +12,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Callie - [Under the microscope](https://callies-page.notion.site/Midterm-314949c57beb807397cefd5d2ac56cc9)
 * Fiona - [I love you painting tool](https://editor.p5js.org/FionaHuang/sketches/VvqrqNPzM)
 * Guy - [Time Flies](https://editor.p5js.org/TheMarkerGuy/full/BYuU_Ui5S)
-* Aram - [Robotic Arm] (https://arampundak.github.io/itpblog/Nature-of-Code/Simulation-Project---1.2-Fast-Iterations)
+* Aram - [Robotic Arm](https://arampundak.github.io/itpblog/Nature-of-Code/Simulation-Project---1.2-Fast-Iterations)
