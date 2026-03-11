@@ -11,4 +11,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Ivan - [Music of the Wind](https://giav2030.github.io/); [blog](https://magnificent-thrush-e21.notion.site/Midterm-Music-of-the-Wind-320af22aea58807dadefc323f040c68d)
 * Callie - [Under the microscope](https://callies-page.notion.site/Midterm-314949c57beb807397cefd5d2ac56cc9)
 * Fiona - [I love you painting tool](https://editor.p5js.org/FionaHuang/sketches/VvqrqNPzM)
-* Guy - [Times Fly](https://editor.p5js.org/TheMarkerGuy/full/BYuU_Ui5S)
+* Guy - [Time Flies](https://editor.p5js.org/TheMarkerGuy/full/BYuU_Ui5S)
