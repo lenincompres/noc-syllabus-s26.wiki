@@ -4,3 +4,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 
 * Name - [Project Title](project url)
 * Matt - [The Digital is Ephemeral](https://mattblanco.me/itp-nature-of-code/simulation/index.html)
+* arjun - emergent system, multiple software-interpretations (live-code demo); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_midterm-log)
