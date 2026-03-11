@@ -13,3 +13,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Fiona - [I love you painting tool](https://editor.p5js.org/FionaHuang/sketches/VvqrqNPzM)
 * Guy - [Time Flies](https://editor.p5js.org/TheMarkerGuy/full/BYuU_Ui5S)
 * Aram - [Robotic Arm](https://arampundak.github.io/itpblog/Nature-of-Code/Simulation-Project---1.2-Fast-Iterations)
+* Kia - [Bubble Tea Physics Simulator](https://kiaaa-bai.github.io/Boba-Simulator/); [blog](https://www.notion.so/Simulation-Bubble-Tea-Physics-Simulator-31f7f5ba759f8056a425c1d537f9998b?source=copy_link)
