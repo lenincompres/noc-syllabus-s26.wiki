@@ -11,3 +11,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * arjun: [sketch-1 cellular automata & non-fractal fractal](https://arjunmakesthings.github.io/nature-of-code_sp2026/sketches/week-8_cellular-automata-and-fractals_1/index.html); [blog-post](https://arjunmakesthings.github.io/itp-blog/nature-of-code/noc_experiments_week-8).
 
 * arjun: [Rock Paper Scissors CA](https://editor.p5js.org/yb2664/sketches/WZsGsVyER);
+* Fiona: [Flower] (https://editor.p5js.org/FionaHuang/full/Jlb9b9a44);
