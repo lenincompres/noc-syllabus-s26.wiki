@@ -15,3 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Ivan: [sketch](https://giav2030.github.io/giav2030.github.io_mxVisualizer/), [blog](https://magnificent-thrush-e21.notion.site/Assignment-Mx-Visualizer-335af22aea5880fda030fe0e12aa7c2b?pvs=74)
 * Raven：[sketch](https://editor.p5js.org/Raven2950/full/NE3cS0Bww)
 * Han：[Ink](https://editor.p5js.org/baohan9986/sketches/iFhMhB4ZP)
+* Matt: [3D Game of Life](https://mattblanco.me/itp-nature-of-code/07_automata/index.html)
