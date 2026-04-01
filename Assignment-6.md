@@ -15,3 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Raven：[sketch](https://editor.p5js.org/Raven2950/full/NE3cS0Bww)
 * Han：[Ink](https://editor.p5js.org/baohan9986/sketches/iFhMhB4ZP)
 * Matt: [3D Game of Life](https://mattblanco.me/itp-nature-of-code/07_automata/index.html)
+* Callie: [Game of life shader remix](https://callies-page.notion.site/Assignment-6-327949c57beb809ca73ed1ec05b6a6ea)
