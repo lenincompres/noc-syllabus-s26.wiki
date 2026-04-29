@@ -7,7 +7,6 @@
 * [Assignment 5](Assignment-5) - Particles
 * [Simulation](Simulation) - Simulation Project
 * [Assignment 6](Assignment-6) - Fractals
-* [Final Project](Final-Project)
 
 ### Final
 * [Final Project Proposals](Project-Proposals)
