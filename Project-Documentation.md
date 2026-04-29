@@ -4,3 +4,4 @@ Here are the **[project guidelines](https://github.com/lenincompres/noc-syllabus
 
 * arjun & aram - [the ultimate battle of (wordle) wits or can you beat a 1-byte-per-second computer?](https://github.com/arjunmakesthings/noc-final)
 * Aditya - [Branch Notebook](https://thenatureofcode-aditya-s26.netlify.app/)
+* Callie - [hermit crabs](https://callies-page.notion.site/Final-33c949c57beb80d88831fefbdda4d71d)
